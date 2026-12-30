@@ -1,0 +1,12 @@
+/.installer/
+/.venv/
+/data/
+/rebuilt/
+/results/
+/output/
+__pycache__/
+*.pyc
+*.class
+*.jar
+*.log
+/spark-warehouse/

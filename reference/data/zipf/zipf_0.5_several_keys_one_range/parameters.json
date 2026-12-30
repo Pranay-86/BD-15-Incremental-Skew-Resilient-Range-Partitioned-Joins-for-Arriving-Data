@@ -1,0 +1,90 @@
+{
+  "dataset": "zipf_0.5_several_keys_one_range",
+  "owner": "Shiva",
+  "config": {
+    "key_domain_size": 100000,
+    "ranges": 32,
+    "batches": 10,
+    "key_domain_overlap_percent": 100,
+    "additional_duplicate_rate_percent": 0,
+    "null_rate_percent": 0,
+    "first_drift_batch": 4,
+    "redirect_percent": 10,
+    "tail_rank": 50000,
+    "pair_cap": 200000000,
+    "drift_modes": [
+      "several_keys_one_range"
+    ],
+    "zipf_levels": [
+      {
+        "exponent": 0.5,
+        "initial_rows_per_input": 190000,
+        "batch_rows_per_input": 19000
+      }
+    ]
+  },
+  "python_version": "3.10.12",
+  "seeds": {
+    "R": {
+      "zipf": 10480693229386899448,
+      "drift_positions": 15843487187192706995
+    },
+    "S": {
+      "zipf": 3901433668084934186,
+      "drift_positions": 13070252872079139045
+    }
+  },
+  "initial_range_boundaries": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    13,
+    18,
+    26,
+    39,
+    57,
+    80,
+    114,
+    169,
+    247,
+    355,
+    524,
+    755,
+    1092,
+    1582,
+    2318,
+    3373,
+    4893,
+    7093,
+    10417,
+    15151,
+    22192,
+    32211,
+    46962,
+    68483
+  ],
+  "redirected_rows_per_input_per_drift_batch": {
+    "49998": 380,
+    "49999": 380,
+    "50000": 380,
+    "50001": 380,
+    "50002": 380
+  },
+  "exact_cumulative_join_pairs_by_batch": [
+    1093704,
+    1326162,
+    1578353,
+    1853372,
+    2840025,
+    5296549,
+    9215694,
+    14600449,
+    21445148,
+    29746691,
+    39515500
+  ]
+}

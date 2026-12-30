@@ -1,0 +1,18 @@
+{
+  "key_domain_size": 100000,
+  "ranges": 32,
+  "batches": 10,
+  "key_domain_overlap_percent": 100,
+  "additional_duplicate_rate_percent": 0,
+  "null_rate_percent": 0,
+  "first_drift_batch": 4,
+  "redirect_percent": 10,
+  "tail_rank": 50000,
+  "pair_cap": 200000000,
+  "drift_modes": ["new_hot_key", "several_keys_one_range", "drift_across_ranges"],
+  "zipf_levels": [
+    {"exponent": 0.5, "initial_rows_per_input": 190000, "batch_rows_per_input": 19000},
+    {"exponent": 1.0, "initial_rows_per_input": 60000, "batch_rows_per_input": 6000},
+    {"exponent": 1.5, "initial_rows_per_input": 16000, "batch_rows_per_input": 1600}
+  ]
+}

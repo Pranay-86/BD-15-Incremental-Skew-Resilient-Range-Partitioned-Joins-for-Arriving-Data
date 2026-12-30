@@ -1,0 +1,24 @@
+{
+  "dataset": "tpch_sf1",
+  "owner": "Shiva",
+  "scale_factor": 1,
+  "source": "https://github.com/databricks/tpch-dbgen",
+  "dbgen_commit": "6985da461c641fd0d255b214f2d693f1bf08bc33",
+  "dbgen_version": "2.17.2",
+  "dbgen_args": [
+    "-s",
+    "1",
+    "-T",
+    "o"
+  ],
+  "join_key": "orderkey",
+  "batch_column": "orderdate",
+  "physical_partition": "batch_month",
+  "orders_rows": 1500000,
+  "lineitem_rows": 6001215,
+  "exact_join_pairs": 6001215,
+  "same_order_date_pairs": 6001215,
+  "daily_batches": 2406,
+  "first_batch": "1992-01-01",
+  "last_batch": "1998-08-02"
+}

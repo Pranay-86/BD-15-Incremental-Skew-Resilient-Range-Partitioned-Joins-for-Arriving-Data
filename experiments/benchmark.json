@@ -1,0 +1,50 @@
+{
+  "initial_ranges": 32,
+  "thresholds": [
+    1.5,
+    2.0,
+    3.0
+  ],
+  "selected_threshold": 2.0,
+  "warmup": 1,
+  "discard": 1,
+  "repeats": 3,
+  "sample_rate": 0.1,
+  "salts": 16,
+  "realism_windows": 11,
+  "realism": [
+    "tpch_sf1",
+    "uci_clickstream"
+  ],
+  "check_methods": [
+    "selective",
+    "static",
+    "full_replan",
+    "defaults",
+    "aqe"
+  ],
+  "pilot_methods": [
+    "selective",
+    "static",
+    "full_replan",
+    "defaults",
+    "aqe"
+  ],
+  "full_methods": [
+    "selective",
+    "static",
+    "full_replan",
+    "defaults",
+    "aqe",
+    "broadcast",
+    "salting",
+    "sampled"
+  ],
+  "reuse_pilot": [
+    "selective",
+    "static",
+    "full_replan",
+    "defaults",
+    "aqe"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "no_op_verified": true,
+  "no_op_rewritten_files": 0,
+  "open_ends_verified": true,
+  "ranges_replaced": 1,
+  "files_rewritten": 2,
+  "unaffected_files": 4,
+  "cumulative_pairs": 33,
+  "pair_counts_and_checksums_verified": true
+}

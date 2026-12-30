@@ -1,0 +1,24 @@
+{
+  "threshold": 2.0,
+  "pilot_median_replay_s": {
+    "1.5": 1.60364866800046,
+    "2.0": 1.4922140180001406,
+    "3.0": 1.723487947000649
+  },
+  "share_lower_quartile": 1.0,
+  "share_upper_quartile": 1.0,
+  "dominant_key_groups": {
+    "mixed": {
+      "observations": 39,
+      "median_share": 0.9969909669851483,
+      "median_residual_imbalance": 20.90526734532042,
+      "median_imbalance_change": 0.0
+    },
+    "single_key": {
+      "observations": 150,
+      "median_share": 1.0,
+      "median_residual_imbalance": 19.507063174069643,
+      "median_imbalance_change": 0.0
+    }
+  }
+}
